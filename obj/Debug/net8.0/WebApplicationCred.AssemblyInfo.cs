@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WebApplicationCred")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4aaa4eefe6d1b741d64c6887f46727dbe48abc61")]
 [assembly: System.Reflection.AssemblyProductAttribute("WebApplicationCred")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WebApplicationCred")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
