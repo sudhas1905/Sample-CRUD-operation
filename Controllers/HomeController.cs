@@ -34,7 +34,7 @@ namespace WebApplicationCred.Controllers
             }
             catch (Exception)
             {
-                TempData["msg"] = "Doesn't Add";
+                TempData["msg"] = "Doesn't Ad";
                 return View();
             }
         }
